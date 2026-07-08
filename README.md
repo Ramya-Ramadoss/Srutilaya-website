@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:5D001E,100:B22222&text=SRUTILAYA%20&fontSize=48&fontColor=FBE9E7&animation=fadeIn"/>
+</p>
+
+
 <div align="center">
 
 # 💃 Sruthilaya Dance Academy
